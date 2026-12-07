@@ -102,6 +102,7 @@ nav: true
 #### メディア掲載・出演
 <img width = "750" alt = "メディア出演一例" src = "/assets/img/media_logos_jpn.png">
 
+- [フジテレビ Mr.サンデー](fnn.jp/articles/-/1161766). 2026年11月29日.
 - [Record-low births shine spotlight on Japan's declining marriage rate](https://www3.nhk.or.jp/nhkworld/en/news/videos/20260603173324381/). NHK WORLD. 2026年6月3日.（英語）
 - 日本テレビ「ZIP!」ニュースのギモン. 2026年5月5日.
 - [Love, engineered in the age of AI](https://www.japantimes.co.jp/life/2026/02/13/lifestyle/japan-ai-dating-marriage/). Japan Times. 2026年2月13日.（英語）
