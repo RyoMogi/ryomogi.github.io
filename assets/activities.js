@@ -9,10 +9,10 @@
     if(!response.ok)throw new Error('Unable to load activities');
     const data=await response.json();
     if(!Array.isArray(data[lang]))throw new Error('Invalid activities file');
-    const items=data[lang].filter(x=>x&&/^\\d{4}-\\d{2}-\\d{2}$/.test(x.date)
+    const items=data[lang].filter(x=>x&&/^\d{4}-\d{2}-\d{2}$/.test(x.date)
       &&['talk','media','writing'].includes(x.category)&&typeof x.title==='string'&&x.title.trim())
       .sort((a,b)=>b.date.localeCompare(a.date));
-    const validUrl=url=>typeof url==='string'&&/^https?:\\/\\//i.test(url);
+    const validUrl=url=>typeof url==='string'&&/^https?:\/\//i.test(url);
     if(archive&&items.length){
       const f=document.createDocumentFragment();
       for(const entry of items){
