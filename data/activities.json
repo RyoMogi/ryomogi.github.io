@@ -1,0 +1,732 @@
+{
+  "ja": [
+    {
+      "id": "tv-the-time-2026-12-09",
+      "date": "2026-12-09",
+      "category": "media",
+      "title": "TBS「THE TIME,」にインタビュー出演",
+      "url": "",
+      "home": true
+    },
+    {
+      "id": "tv-toretate-2026-12-02",
+      "date": "2026-12-02",
+      "category": "media",
+      "title": "カンテレ「旬感LIVE とれたてっ！」にインタビュー出演",
+      "url": "https://www.youtube.com/watch?v=-gbqRFvH6Z0",
+      "home": true
+    },
+    {
+      "id": "tv-mrsunday-2026-11-29",
+      "date": "2026-11-29",
+      "category": "media",
+      "title": "フジテレビ「Mr.サンデー」にインタビュー出演",
+      "url": "https://www.fnn.jp/articles/-/1161766?display=full",
+      "home": true
+    },
+    {
+      "id": "archive-1",
+      "date": "2026-06-03",
+      "category": "media",
+      "title": "NHK WORLD「Record-low births shine spotlight on Japan’s declining marriage rate」",
+      "url": "https://www3.nhk.or.jp/nhkworld/en/news/videos/20260603173324381/",
+      "home": false
+    },
+    {
+      "id": "archive-2",
+      "date": "2026-02-27",
+      "category": "media",
+      "title": "読売新聞「東京2兆円支援成果」",
+      "url": "",
+      "home": false
+    },
+    {
+      "id": "archive-3",
+      "date": "2026-02-13",
+      "category": "media",
+      "title": "The Japan Times「Love, engineered in the age of AI」",
+      "url": "https://www.japantimes.co.jp/life/2026/02/13/lifestyle/japan-ai-dating-marriage/",
+      "home": false
+    },
+    {
+      "id": "archive-4",
+      "date": "2026-02-13",
+      "category": "talk",
+      "title": "佐賀市 令和7年度 第1回まち・ひと・しごと創生推進会議",
+      "url": "",
+      "home": true,
+      "homeTitle": "佐賀市の会議に参加"
+    },
+    {
+      "id": "archive-5",
+      "date": "2025-12-28",
+      "category": "media",
+      "title": "CBCテレビ「報道のチカラ2025」",
+      "url": "https://newsdig.tbs.co.jp/articles/-/2367350?display=1",
+      "home": false
+    },
+    {
+      "id": "archive-6",
+      "date": "2025-11-26",
+      "category": "talk",
+      "title": "Nesta・BIT「What can we learn from Japan’s approach to healthy ageing?」",
+      "url": "https://www.youtube.com/live/ckWXcIls7nc",
+      "home": true,
+      "homeTitle": "Nesta・BIT主催イベントに登壇"
+    },
+    {
+      "id": "archive-7",
+      "date": "2025-09-30",
+      "category": "media",
+      "title": "RTVE Radio 5「Todo por hacer」",
+      "url": "https://www.rtve.es/play/audios/todo-por-hacer/ia-generacion-voces-30-09-25/16751021/",
+      "home": false
+    },
+    {
+      "id": "archive-8",
+      "date": "2025-09-25",
+      "category": "media",
+      "title": "Financial Times「What superstition tells us about humanity」",
+      "url": "https://www.ft.com/content/ffa159c2-33f0-49f8-ad69-e78893d7f377",
+      "home": true,
+      "homeTitle": "Financial Timesに掲載"
+    },
+    {
+      "id": "archive-9",
+      "date": "2025-09-03",
+      "category": "media",
+      "title": "Forbes JAPAN「日本の若者7割に交際相手がいない」",
+      "url": "https://forbesjapan.com/articles/detail/81619",
+      "home": false
+    },
+    {
+      "id": "archive-10",
+      "date": "2025-07-29",
+      "category": "talk",
+      "title": "SMFG GREEN×GLOBE Partners 講演",
+      "url": "https://ggpartners.jp/article/000817.html",
+      "home": false
+    },
+    {
+      "id": "archive-11",
+      "date": "2025-07-08",
+      "category": "talk",
+      "title": "富山市 人口減少・少子化対策スタートアップ特別講演会",
+      "url": "",
+      "home": false
+    },
+    {
+      "id": "archive-12",
+      "date": "2025-06-16",
+      "category": "talk",
+      "title": "お茶の水女子大学 博士のキャリアセミナー",
+      "url": "",
+      "home": false
+    },
+    {
+      "id": "archive-13",
+      "date": "2025-06-05",
+      "category": "media",
+      "title": "福井新聞「出生増、家事育児分担が鍵」",
+      "url": "https://www.fukuishimbun.co.jp/articles/-/2326894",
+      "home": false
+    },
+    {
+      "id": "archive-14",
+      "date": "2025-05-14",
+      "category": "talk",
+      "title": "PolicyGarage 研究会「自治体の独自少子化施策」",
+      "url": "",
+      "home": false
+    },
+    {
+      "id": "archive-15",
+      "date": "2025-04-24",
+      "category": "media",
+      "title": "日本経済新聞「少子化対策、新規より既存策の広報と評価を」",
+      "url": "https://www.nikkei.com/article/DGXZQOCD087MD0Y5A400C2000000/",
+      "home": false
+    },
+    {
+      "id": "archive-16",
+      "date": "2025-04-17",
+      "category": "talk",
+      "title": "青森県 こども家庭部職員研修",
+      "url": "",
+      "home": false
+    },
+    {
+      "id": "archive-17",
+      "date": "2025-04-17",
+      "category": "media",
+      "title": "集英社オンライン：人口減少と移民をめぐる取材",
+      "url": "",
+      "home": false
+    },
+    {
+      "id": "archive-18",
+      "date": "2025-04-11",
+      "category": "talk",
+      "title": "福井県 令和6年度子育て意識調査 結果報告会",
+      "url": "",
+      "home": false
+    },
+    {
+      "id": "archive-19",
+      "date": "2025-04-09",
+      "category": "talk",
+      "title": "佐賀市「佐賀市の少子化に関する講演会」",
+      "url": "",
+      "home": false
+    },
+    {
+      "id": "archive-20",
+      "date": "2025-03-17",
+      "category": "writing",
+      "title": "日経グローカル「少子化を知るための人口統計の読み方」最終回",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20250317G044/preview",
+      "home": false
+    },
+    {
+      "id": "archive-21",
+      "date": "2025-02-17",
+      "category": "writing",
+      "title": "日経グローカル「人口統計の読み方」第5回",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20250217G048/preview",
+      "home": false
+    },
+    {
+      "id": "archive-22",
+      "date": "2025-01-20",
+      "category": "writing",
+      "title": "日経グローカル「人口統計の読み方」第4回",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20250120G054/preview",
+      "home": false
+    },
+    {
+      "id": "archive-23",
+      "date": "2024-12-16",
+      "category": "writing",
+      "title": "日経グローカル「人口統計の読み方」第3回",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20241216G050/preview",
+      "home": false
+    },
+    {
+      "id": "archive-24",
+      "date": "2024-11-18",
+      "category": "writing",
+      "title": "日経グローカル「人口統計の読み方」第2回",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20241118G058/preview",
+      "home": false
+    },
+    {
+      "id": "archive-25",
+      "date": "2024-10-21",
+      "category": "writing",
+      "title": "日経グローカル「人口統計の読み方」第1回",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20241021G052/preview",
+      "home": false
+    },
+    {
+      "id": "archive-26",
+      "date": "2024-09-16",
+      "category": "writing",
+      "title": "日経グローカル「欧州少子化事情」最終回",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20240916G048/preview",
+      "home": false
+    },
+    {
+      "id": "archive-27",
+      "date": "2024-08-19",
+      "category": "writing",
+      "title": "日経グローカル「欧州少子化事情」ドイツ編",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20240819G060/preview",
+      "home": false
+    },
+    {
+      "id": "archive-28",
+      "date": "2024-07-15",
+      "category": "writing",
+      "title": "日経グローカル「欧州少子化事情」フランス編",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20240715G048/preview",
+      "home": false
+    },
+    {
+      "id": "archive-29",
+      "date": "2024-06-24",
+      "category": "media",
+      "title": "週刊プレイボーイ「なぜ少子化対策をしても人口減少は止まらないのか？」",
+      "url": "https://wpb.shueisha.co.jp/news/society/2024/06/28/123687/",
+      "home": false
+    },
+    {
+      "id": "archive-30",
+      "date": "2024-06-20",
+      "category": "media",
+      "title": "朝日新聞デジタル「家事育児の分担、理想は半々だけど実態は」",
+      "url": "https://www.asahi.com/articles/ASS6M44JWS6MPGJB00SM.html",
+      "home": false
+    },
+    {
+      "id": "archive-31",
+      "date": "2024-06-17",
+      "category": "writing",
+      "title": "日経グローカル「欧州少子化事情」ハンガリー編",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20240617G062/preview",
+      "home": false
+    },
+    {
+      "id": "archive-32",
+      "date": "2024-05-20",
+      "category": "writing",
+      "title": "日経グローカル「欧州少子化事情」スペイン編",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20240520G090/preview",
+      "home": false
+    },
+    {
+      "id": "archive-33",
+      "date": "2024-05-18",
+      "category": "media",
+      "title": "日本経済新聞「少子化、欧州で再加速」",
+      "url": "https://www.nikkei.com/article/DGXZQOFE15AU30V10C24A2000000/",
+      "home": false
+    },
+    {
+      "id": "archive-34",
+      "date": "2024-04-15",
+      "category": "writing",
+      "title": "日経グローカル「欧州少子化事情」デンマーク編",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20240415G046/preview",
+      "home": false
+    },
+    {
+      "id": "archive-35",
+      "date": "2024-03-18",
+      "category": "writing",
+      "title": "日経グローカル「日本の人口減～北欧から考える」最終回",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20240318G066/preview",
+      "home": false
+    },
+    {
+      "id": "archive-36",
+      "date": "2024-02-19",
+      "category": "writing",
+      "title": "日経グローカル「日本の人口減～北欧から考える」第5回",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20240219G050/preview",
+      "home": false
+    },
+    {
+      "id": "archive-37",
+      "date": "2024-01-15",
+      "category": "writing",
+      "title": "日経グローカル「日本の人口減～北欧から考える」第4回",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20240115G062/preview",
+      "home": false
+    },
+    {
+      "id": "archive-38",
+      "date": "2023-12-18",
+      "category": "writing",
+      "title": "日経グローカル「日本の人口減～北欧から考える」第3回",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20231218G058/preview",
+      "home": false
+    },
+    {
+      "id": "archive-39",
+      "date": "2023-11-20",
+      "category": "writing",
+      "title": "日経グローカル「日本の人口減～北欧から考える」第2回",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20231120G050/preview",
+      "home": false
+    },
+    {
+      "id": "archive-40",
+      "date": "2023-10-16",
+      "category": "writing",
+      "title": "日経グローカル「日本の人口減～北欧から考える」第1回",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20231016G050/preview",
+      "home": false
+    },
+    {
+      "id": "archive-41",
+      "date": "2023-09-01",
+      "category": "writing",
+      "title": "The HEADLINE「なぜ日本で少子化が起きているのか？」",
+      "url": "https://www.theheadline.jp/articles/927",
+      "home": false
+    },
+    {
+      "id": "archive-42",
+      "date": "2023-03-23",
+      "category": "media",
+      "title": "Bloomberg「異次元の少子化対策は日本を救えるか」",
+      "url": "https://www.bloomberg.co.jp/news/articles/2023-03-23/RRYJO4DWX2PS01",
+      "home": false
+    }
+  ],
+  "en": [
+    {
+      "id": "tv-the-time-2026-12-09",
+      "date": "2026-12-09",
+      "category": "media",
+      "title": "TBS THE TIME,: recorded interview",
+      "url": "",
+      "home": false
+    },
+    {
+      "id": "tv-toretate-2026-12-02",
+      "date": "2026-12-02",
+      "category": "media",
+      "title": "Kansai TV Shunkan LIVE Toretate!: recorded interview",
+      "url": "https://www.youtube.com/watch?v=-gbqRFvH6Z0",
+      "home": false
+    },
+    {
+      "id": "tv-mrsunday-2026-11-29",
+      "date": "2026-11-29",
+      "category": "media",
+      "title": "Fuji TV Mr. Sunday: recorded interview",
+      "url": "https://www.fnn.jp/articles/-/1161766?display=full",
+      "home": false
+    },
+    {
+      "id": "archive-1",
+      "date": "2026-06-03",
+      "category": "media",
+      "title": "NHK WORLD: Japan’s declining marriage rate",
+      "url": "https://www3.nhk.or.jp/nhkworld/en/news/videos/20260603173324381/",
+      "home": false
+    },
+    {
+      "id": "archive-2",
+      "date": "2026-02-27",
+      "category": "media",
+      "title": "Yomiuri Shimbun: reporting on Tokyo family policy",
+      "url": "",
+      "home": false
+    },
+    {
+      "id": "archive-3",
+      "date": "2026-02-13",
+      "category": "media",
+      "title": "The Japan Times: Love, engineered in the age of AI",
+      "url": "https://www.japantimes.co.jp/life/2026/02/13/lifestyle/japan-ai-dating-marriage/",
+      "home": false
+    },
+    {
+      "id": "archive-4",
+      "date": "2026-02-13",
+      "category": "talk",
+      "title": "Saga City planning meeting",
+      "url": "",
+      "home": true,
+      "homeTitle": "Participation in a Saga City meeting"
+    },
+    {
+      "id": "archive-5",
+      "date": "2025-12-28",
+      "category": "media",
+      "title": "CBC TV: Reporting on demographic decline",
+      "url": "https://newsdig.tbs.co.jp/articles/-/2367350?display=1",
+      "home": false
+    },
+    {
+      "id": "archive-6",
+      "date": "2025-11-26",
+      "category": "talk",
+      "title": "Nesta & BIT: What can we learn from Japan’s approach to healthy ageing?",
+      "url": "https://www.youtube.com/live/ckWXcIls7nc",
+      "home": true,
+      "homeTitle": "Speaking at a Nesta & BIT event"
+    },
+    {
+      "id": "archive-7",
+      "date": "2025-09-30",
+      "category": "media",
+      "title": "RTVE Radio 5: Todo por hacer",
+      "url": "https://www.rtve.es/play/audios/todo-por-hacer/ia-generacion-voces-30-09-25/16751021/",
+      "home": false
+    },
+    {
+      "id": "archive-8",
+      "date": "2025-09-25",
+      "category": "media",
+      "title": "Financial Times: What superstition tells us about humanity",
+      "url": "https://www.ft.com/content/ffa159c2-33f0-49f8-ad69-e78893d7f377",
+      "home": true,
+      "homeTitle": "Featured in the Financial Times"
+    },
+    {
+      "id": "archive-9",
+      "date": "2025-09-03",
+      "category": "media",
+      "title": "Forbes JAPAN feature on partnerships in Japan",
+      "url": "https://forbesjapan.com/articles/detail/81619",
+      "home": false
+    },
+    {
+      "id": "archive-10",
+      "date": "2025-07-29",
+      "category": "talk",
+      "title": "SMFG GREEN×GLOBE Partners talk",
+      "url": "https://ggpartners.jp/article/000817.html",
+      "home": false
+    },
+    {
+      "id": "archive-11",
+      "date": "2025-07-08",
+      "category": "talk",
+      "title": "Toyama City invited talk",
+      "url": "",
+      "home": false
+    },
+    {
+      "id": "archive-12",
+      "date": "2025-06-16",
+      "category": "talk",
+      "title": "Ochanomizu University careers seminar",
+      "url": "",
+      "home": false
+    },
+    {
+      "id": "archive-13",
+      "date": "2025-06-05",
+      "category": "media",
+      "title": "Fukui Shimbun interview",
+      "url": "https://www.fukuishimbun.co.jp/articles/-/2326894",
+      "home": false
+    },
+    {
+      "id": "archive-14",
+      "date": "2025-05-14",
+      "category": "talk",
+      "title": "PolicyGarage seminar on policy awareness",
+      "url": "",
+      "home": false
+    },
+    {
+      "id": "archive-15",
+      "date": "2025-04-24",
+      "category": "media",
+      "title": "Nikkei interview on fertility policy",
+      "url": "https://www.nikkei.com/article/DGXZQOCD087MD0Y5A400C2000000/",
+      "home": false
+    },
+    {
+      "id": "archive-16",
+      "date": "2025-04-17",
+      "category": "talk",
+      "title": "Aomori Prefecture staff training",
+      "url": "",
+      "home": false
+    },
+    {
+      "id": "archive-17",
+      "date": "2025-04-17",
+      "category": "media",
+      "title": "Shueisha Online: population decline and immigration",
+      "url": "",
+      "home": false
+    },
+    {
+      "id": "archive-18",
+      "date": "2025-04-11",
+      "category": "talk",
+      "title": "Fukui Prefecture research briefing",
+      "url": "",
+      "home": false
+    },
+    {
+      "id": "archive-19",
+      "date": "2025-04-09",
+      "category": "talk",
+      "title": "Saga City invited talk",
+      "url": "",
+      "home": false
+    },
+    {
+      "id": "archive-20",
+      "date": "2025-03-17",
+      "category": "writing",
+      "title": "Nikkei Glocal: Reading population statistics (series)",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20250317G044/preview",
+      "home": false
+    },
+    {
+      "id": "archive-21",
+      "date": "2025-02-17",
+      "category": "writing",
+      "title": "Nikkei Glocal: reading demographic statistics (Part 5)",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20250217G048/preview",
+      "home": false
+    },
+    {
+      "id": "archive-22",
+      "date": "2025-01-20",
+      "category": "writing",
+      "title": "Nikkei Glocal: reading demographic statistics (Part 4)",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20250120G054/preview",
+      "home": false
+    },
+    {
+      "id": "archive-23",
+      "date": "2024-12-16",
+      "category": "writing",
+      "title": "Nikkei Glocal: reading demographic statistics (Part 3)",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20241216G050/preview",
+      "home": false
+    },
+    {
+      "id": "archive-24",
+      "date": "2024-11-18",
+      "category": "writing",
+      "title": "Nikkei Glocal: reading demographic statistics (Part 2)",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20241118G058/preview",
+      "home": false
+    },
+    {
+      "id": "archive-25",
+      "date": "2024-10-21",
+      "category": "writing",
+      "title": "Nikkei Glocal: reading demographic statistics (Part 1)",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20241021G052/preview",
+      "home": false
+    },
+    {
+      "id": "archive-26",
+      "date": "2024-09-16",
+      "category": "writing",
+      "title": "Nikkei Glocal: European low fertility (series)",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20240916G048/preview",
+      "home": false
+    },
+    {
+      "id": "archive-27",
+      "date": "2024-08-19",
+      "category": "writing",
+      "title": "Nikkei Glocal: European low fertility (Germany)",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20240819G060/preview",
+      "home": false
+    },
+    {
+      "id": "archive-28",
+      "date": "2024-07-15",
+      "category": "writing",
+      "title": "Nikkei Glocal: European low fertility (France)",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20240715G048/preview",
+      "home": false
+    },
+    {
+      "id": "archive-29",
+      "date": "2024-06-24",
+      "category": "media",
+      "title": "Weekly Playboy: low fertility and population decline",
+      "url": "https://wpb.shueisha.co.jp/news/society/2024/06/28/123687/",
+      "home": false
+    },
+    {
+      "id": "archive-30",
+      "date": "2024-06-20",
+      "category": "media",
+      "title": "Asahi Shimbun: parenting responsibilities",
+      "url": "https://www.asahi.com/articles/ASS6M44JWS6MPGJB00SM.html",
+      "home": false
+    },
+    {
+      "id": "archive-31",
+      "date": "2024-06-17",
+      "category": "writing",
+      "title": "Nikkei Glocal: European low fertility (Hungary)",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20240617G062/preview",
+      "home": false
+    },
+    {
+      "id": "archive-32",
+      "date": "2024-05-20",
+      "category": "writing",
+      "title": "Nikkei Glocal: European low fertility (Spain)",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20240520G090/preview",
+      "home": false
+    },
+    {
+      "id": "archive-33",
+      "date": "2024-05-18",
+      "category": "media",
+      "title": "Nikkei: renewed fertility decline in Europe",
+      "url": "https://www.nikkei.com/article/DGXZQOFE15AU30V10C24A2000000/",
+      "home": false
+    },
+    {
+      "id": "archive-34",
+      "date": "2024-04-15",
+      "category": "writing",
+      "title": "Nikkei Glocal: European low fertility (Denmark)",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20240415G046/preview",
+      "home": false
+    },
+    {
+      "id": "archive-35",
+      "date": "2024-03-18",
+      "category": "writing",
+      "title": "Nikkei Glocal: Japan and Nordic population decline (series)",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20240318G066/preview",
+      "home": false
+    },
+    {
+      "id": "archive-36",
+      "date": "2024-02-19",
+      "category": "writing",
+      "title": "Nikkei Glocal: Japan and Nordic countries (Part 5)",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20240219G050/preview",
+      "home": false
+    },
+    {
+      "id": "archive-37",
+      "date": "2024-01-15",
+      "category": "writing",
+      "title": "Nikkei Glocal: Japan and Nordic countries (Part 4)",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20240115G062/preview",
+      "home": false
+    },
+    {
+      "id": "archive-38",
+      "date": "2023-12-18",
+      "category": "writing",
+      "title": "Nikkei Glocal: Japan and Nordic countries (Part 3)",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20231218G058/preview",
+      "home": false
+    },
+    {
+      "id": "archive-39",
+      "date": "2023-11-20",
+      "category": "writing",
+      "title": "Nikkei Glocal: Japan and Nordic countries (Part 2)",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20231120G050/preview",
+      "home": false
+    },
+    {
+      "id": "archive-40",
+      "date": "2023-10-16",
+      "category": "writing",
+      "title": "Nikkei Glocal: Japan and Nordic countries (Part 1)",
+      "url": "https://www.nikkei.com/compass/content/GL1KDB20231016G050/preview",
+      "home": false
+    },
+    {
+      "id": "archive-41",
+      "date": "2023-09-01",
+      "category": "writing",
+      "title": "The HEADLINE: why fertility is declining in Japan",
+      "url": "https://www.theheadline.jp/articles/927",
+      "home": false
+    },
+    {
+      "id": "archive-42",
+      "date": "2023-03-23",
+      "category": "media",
+      "title": "Bloomberg Japan: fertility policy",
+      "url": "https://www.bloomberg.co.jp/news/articles/2023-03-23/RRYJO4DWX2PS01",
+      "home": false
+    }
+  ]
+}
