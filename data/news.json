@@ -1,0 +1,42 @@
+{
+  "ja": [
+    {
+      "date": "2026-02-13",
+      "type": "講演",
+      "title": "佐賀市の会議に参加",
+      "url": ""
+    },
+    {
+      "date": "2025-11-26",
+      "type": "講演",
+      "title": "Nesta・BIT主催イベントに登壇",
+      "url": ""
+    },
+    {
+      "date": "2025-09-25",
+      "type": "メディア",
+      "title": "Financial Timesに掲載",
+      "url": ""
+    }
+  ],
+  "en": [
+    {
+      "date": "2026-02-13",
+      "type": "TALK",
+      "title": "Participation in a Saga City meeting",
+      "url": ""
+    },
+    {
+      "date": "2025-11-26",
+      "type": "TALK",
+      "title": "Speaking at a Nesta & BIT event",
+      "url": ""
+    },
+    {
+      "date": "2025-09-25",
+      "type": "MEDIA",
+      "title": "Featured in the Financial Times",
+      "url": ""
+    }
+  ]
+}
