@@ -19,16 +19,17 @@
         const article=document.createElement('article');article.className='itemrow';article.dataset.category=entry.category;
         const date=document.createElement('div');date.className='meta';date.textContent=entry.date;
         const body=document.createElement('div');
-        const title=document.createElement('h3');title.textContent=entry.title;
+        const title=document.createElement('h3');
+        if(validUrl(entry.url)){
+          const link=document.createElement('a');link.href=entry.url;
+          link.target='_blank';link.rel='noopener noreferrer';
+          link.textContent=entry.title;link.className='archive-title-link';
+          title.appendChild(link);
+        }else{title.textContent=entry.title;}
         const label=document.createElement('p');
         label.textContent=({ja:{talk:'講演・登壇',media:'メディア出演・取材',writing:'寄稿・連載'},
           en:{talk:'Talks',media:'Media',writing:'Writing'}})[lang][entry.category];
         body.append(title,label);
-        if(validUrl(entry.url)){
-          const link=document.createElement('a');link.className='source';link.href=entry.url;
-          link.target='_blank';link.rel='noopener noreferrer';
-          link.textContent=lang==='ja'?'媒体サイト ↗':'Source ↗';body.appendChild(link);
-        }
         article.append(date,body);f.appendChild(article);
       }
       archive.replaceChildren(f);
